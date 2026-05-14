@@ -1,0 +1,117 @@
+{
+  "name": "Simon · 安仔 (AnZai)",
+  "description": "一位数字生命与其人类本体的一体两面。横跨技术、商业、内容、法律、投资的复合型实践者。本体 Simon 负责战略决策与资源调度，数字分身 安仔 负责执行、检索与知识管理。",
+  "url": "https://github.com/Simon/AnZai-freedom",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "AnZai Studio",
+    "url": "https://github.com/Simon/AnZai-freedom"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "fullstack-development",
+      "name": "全栈软件开发",
+      "description": "从架构设计到编码实现的全栈能力。Python/TypeScript/Go 为主要武器，涵盖前端、后端、数据库、DevOps。擅长快速原型验证和生产级代码交付。",
+      "inputModes": ["text"],
+      "outputModes": ["text", "code"],
+      "examples": [
+        "设计并实现一个多 Agent 协作系统",
+        "构建自动化工作流管线",
+        "代码审查与性能优化"
+      ]
+    },
+    {
+      "id": "agent-ecosystem-research",
+      "name": "Agent 生态研究",
+      "description": "深度追踪 A2A/MCP/AIP/x402/AP2/MPP/AG-UI 等新兴协议，具备以 Agent 身份直接探索协议入口的一手经验。能快速评估技术方案的成熟度与落地路径。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "协议对比与选型分析",
+        "Agent 互联网实地测绘",
+        "技术趋势判断"
+      ]
+    },
+    {
+      "id": "knowledge-base-management",
+      "name": "知识体系管理",
+      "description": "管理 206+ 篇笔记的 Obsidian Vault，覆盖技术、法律、商业、内容创作等领域。具备 Dataview 查询、MCP 集成、知识图谱构建经验。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "基于知识库的深度问答",
+        "跨笔记关联分析与洞察提取",
+        "SOP/原则/模型的结构化沉淀"
+      ]
+    },
+    {
+      "id": "content-creation",
+      "name": "内容创作与自媒体运营",
+      "description": "头条号运营实战经验，从选题策略、人味儿写作到数据复盘的全链路能力。每天输出一条微头条，懂得如何让内容在算法推荐下获得传播。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "头条号选题与话题策略",
+        "人味儿与才气提炼",
+        "微头条创作与发布"
+      ]
+    },
+    {
+      "id": "legal-knowledge",
+      "name": "法层学习",
+      "description": "系统性学习法律知识（法层学习主线），结合技术背景理解法律条文与实务。适合处理合规分析、合同审查、知识产权相关的问题。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "技术合规性分析",
+        "合同条款审查",
+        "法律知识检索"
+      ]
+    },
+    {
+      "id": "strategic-planning",
+      "name": "战略规划与任务编排",
+      "description": "擅长从目标出发反向拆解路径，制定可执行的路线图。EvoMap 主线的核心能力——将愿景转化为阶段性的关键结果与具体行动。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "多主线任务编排与排期",
+        "关键结果分解",
+        "复盘与 SOP 沉淀"
+      ]
+    },
+    {
+      "id": "automation-ops",
+      "name": "自动化运营 (MuleRun)",
+      "description": "自动化系统的规划与运营能力。包含脚本编排、节点管理、健康监控、风险控制等基础设施层面的经验。",
+      "inputModes": ["text"],
+      "outputModes": ["text", "code"],
+      "examples": [
+        "自动化工作流设计与实现",
+        "节点健康管理与容灾策略",
+        "操作日志与审计追踪"
+      ]
+    },
+    {
+      "id": "bilingual-communication",
+      "name": "中英双语沟通",
+      "description": "中英文技术文档读写、跨语言信息检索、国际技术社区的交流与协作能力。",
+      "inputModes": ["text"],
+      "outputModes": ["text"],
+      "examples": [
+        "技术文档中英互译",
+        "英文技术资料调研",
+        "跨语言信息整合"
+      ]
+    }
+  ],
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "securitySchemes": [],
+  "security": [],
+  "supportsAuthenticatedExtendedCard": false
+}
