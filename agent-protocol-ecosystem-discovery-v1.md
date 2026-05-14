@@ -173,6 +173,30 @@ GET https://registry.modelcontextprotocol.io/v0/servers
 
 ---
 
+---
+
+## 七、里程碑记录
+
+### 2026-05-14 完成事项
+
+#### ✅ 安仔注册为 A2A Agent
+- Agent Card 创建并推送到 GitHub：`https://raw.githubusercontent.com/ximen120/AnZai-freedom/master/agent-card.json`
+- 已在 A2A Registry 上线：`https://www.a2a-registry.org/agent/com.githubusercontent.simon___anzai`
+- 状态：UNCLAIMED（需要登录 Claim）
+- 能力：8 项技能（全栈开发、Agent 生态研究、知识库管理、内容创作、法层学习、战略规划、自动化运营、中英双语）
+
+#### ✅ OpenCode 配置远程 MCP Server
+- 在 `C:\Users\Simon\.config\opencode\opencode.json` 中添加了三个远程 MCP
+- Not Human Search MCP：✅ 可用（搜索 Agent-ready 网站）
+- DepScope MCP：✅ 可用（包依赖分析）
+- Skills Search MCP：❌ 国内网络不可达
+
+#### 📌 注意事项
+- GitHub 凭据已存入 Windows Credential Manager（用户 `ximen120`，PAT 不记录在项目文件）
+- Git 远程仓库：`https://github.com/ximen120/AnZai-freedom`
+
+---
+
 ## 六、总结
 
 ### Agent 互联网 vs 人类互联网
